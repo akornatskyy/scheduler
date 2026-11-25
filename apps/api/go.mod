@@ -1,10 +1,10 @@
 module github.com/akornatskyy/scheduler
 
-go 1.25
+go 1.26
 
 require (
 	github.com/CAFxX/httpcompression v0.0.9
-	github.com/akornatskyy/goext v1.4.6
+	github.com/akornatskyy/goext v1.4.7
 	github.com/julienschmidt/httprouter v1.3.0
 	github.com/lib/pq v1.12.3
 	github.com/robfig/cron/v3 v3.0.1
