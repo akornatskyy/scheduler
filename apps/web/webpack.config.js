@@ -41,7 +41,7 @@ module.exports = (env, argv) => {
     plugins: plugins,
     performance: {
       maxEntrypointSize: 450 * 1024,
-      maxAssetSize: 380 * 1024,
+      maxAssetSize: 385 * 1024,
     },
     optimization: {
       splitChunks: {

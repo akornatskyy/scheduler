@@ -6,6 +6,13 @@ describe('routes', () => {
   if (!global.Request) {
     (global.Request as unknown) = class Request {
       method = 'GET';
+      signal: AbortSignal;
+      constructor(
+        public url: string,
+        init?: {signal?: AbortSignal},
+      ) {
+        this.signal = init?.signal ?? new AbortController().signal;
+      }
     };
   }
 
